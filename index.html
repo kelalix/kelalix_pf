@@ -12,6 +12,10 @@
     if (__t === 'light' || __t === 'dark') document.documentElement.dataset.theme = __t;
   } catch (e) {}
 </script>
+<script>
+window.PH_AVATAR="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Crect width='72' height='72' fill='%23c9b8f0'/%3E%3Ccircle cx='36' cy='28' r='13' fill='%23fff'/%3E%3Cpath d='M10 72c0-17 11-26 26-26s26 9 26 26z' fill='%23fff'/%3E%3C/svg%3E";
+window.avatarFail=function(i){i.onerror=null;i.dataset.ph="1";i.src=PH_AVATAR;};
+</script>
 <style>
 :root{
   color-scheme:light;
@@ -265,22 +269,20 @@ button:focus-visible,a:focus-visible{outline:1px dotted var(--ink);outline-offse
 .win.max .tbtn.max::before{position:absolute;left:5px;top:0;width:7px;height:7px;margin:0}
 .win.max .tbtn.max::after{content:"";position:absolute;box-sizing:border-box;left:2px;top:3px;width:7px;height:7px;border:1px solid var(--ink);border-top-width:2px;background:var(--window)}
 .win.max{left:0!important;top:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;transform:none!important;padding:0;border-width:0;box-shadow:none;display:flex;flex-direction:column;overflow:hidden}
-.win.max>.content{flex:1;min-height:0;overflow:auto}
-.win.max .grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.win.max#win-about>.content,.win.max#win-discord>.content,.win.max#win-chess>.content,.win.max#win-contact>.content{width:100%;max-width:760px;margin:0 auto}
-.win.max .xo-content{display:flex;flex-direction:column;justify-content:center}
-.win.max .xo-board{width:min(100%,60vmin);gap:8px;padding:10px}
-.win.max .xo-cell{font-size:clamp(44px,13vmin,140px)}
 .pc-online{grid-column:1/-1}
 .pc-online-act{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
 .pc-wrap:not(.narrow) .pc-side{align-self:stretch}
 .pc-wrap:not(.narrow) .pc-moves{flex:1 1 140px;height:auto;min-height:100px}
-.win.max .pc-wrap:not(.narrow) .pc-side{width:clamp(224px,24vw,380px);font-size:14px}
 .win.max .pc-moves{font-size:14px}
 .win.max .pc-status{font-size:15px}
 .tbtn.min{font-size:0}
 .tbtn.min::before{content:"";display:block;width:7px;height:2px;margin:7px auto 0;background:var(--ink)}
 .pc-online-act .listen-btn{padding:3px 6px}
+:root{--tbh:24px}
+.win.max{--z:1}
+.win.max>.content{position:absolute;left:0;top:var(--tbh);width:calc(100%/var(--z));height:calc((100% - var(--tbh))/var(--z));margin:0!important;max-height:none!important;overflow:auto;transform:scale(var(--z));transform-origin:0 0}
+.win.max .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.win.max .pc-wrap:not(.narrow) .pc-side{width:clamp(224px,26%,380px);font-size:14px}
 </style>
 </head>
 <body>
@@ -315,7 +317,7 @@ button:focus-visible,a:focus-visible{outline:1px dotted var(--ink);outline-offse
   <section class="win" id="win-about" data-title="About Me — kelalix" data-icon="globe" data-x="130" data-y="30" data-w="340" hidden>
     <div class="content">
       <div class="about">
-        <img class="pfp" id="aboutPfp" src="https://instagram.fadd1-1.fna.fbcdn.net/v/t51.82787-19/936960025_17957397204311945_559443679791455032_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GBng2DeJH3RZKMw-ADibzg0Qi8MHbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NzguQzMifQ%3D%3D&_nc_ohc=hNtLJIsU_ycQ7kNvwFA_Yix&_nc_oc=Adp_z4g7XQTwAQvYPxXmkK9vdwvg611buEMStFUIb1hhNUy2_19PKJstbxvR-fwgNug&_nc_zt=24&_nc_ht=instagram.fadd1-1.fna&_nc_gid=P7coOqaZJAhK5IGEUFANaw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXUuyeRhup_ZMOvQXx6Rl8kAivbX0OsMLh0u2rtrpmjug&oe=6B1A3CC9" alt="Profile picture" onerror="this.onerror=null;this.src='profile.webp'">
+        <img class="pfp" id="aboutPfp" src="https://instagram.fadd2-1.fna.fbcdn.net/v/t51.82787-19/936960025_17957397204311945_559443679791455032_n.jpg?_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ig_cache_key=GBng2DeJH3RZKMw-ADibzg0Qi8MHbmNDAQAB0j-ccb7-5&amp;ccb=7-5&amp;_nc_sid=669407&amp;efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NzguQzMifQ%3D%3D&amp;_nc_ohc=TcbVPlcAZe4Q7kNvwFg6CB_&amp;_nc_oc=AdoPdAu5eigc3gp6wbbav7z0N84t6cknPEOTSq7xCnx3RXMdwhj6tOjttbZZo5xDbSg&amp;_nc_zt=24&amp;_nc_ht=instagram.fadd2-1.fna&amp;_nc_gid=8h5ZrmxKwFYic3un8LL_Tg&amp;_nc_ss=7bbaf&amp;_nc_ct=FQQ1Ciw8FQIVAgAAAA&amp;oh=00_AQUIRpJEcTS9ZqEFBdkuZ3bArd9745jRDgaDKp5OT7UIGw&amp;oe=6B237749" referrerpolicy="no-referrer" alt="Profile picture" onerror="this.onerror=function(){avatarFail(this)};this.src='profile.webp'">
         <div>
           <h2>kelalix</h2>
           <p>hey, i'm kelalix  cybersecurity enthusiast, developer and chess player. .</p>
@@ -346,7 +348,7 @@ button:focus-visible,a:focus-visible{outline:1px dotted var(--ink);outline-offse
     <div class="content" style="padding:4px">
       <div class="dbanner">
         <div class="avatar-wrap" role="img" aria-label="Avatar dressed as an angel with fluffy wings and a glowing halo">
-          <img class="avatar" id="avatar" src="profile.webp" alt="Discord avatar">
+          <img class="avatar" id="avatar" src="profile.webp" alt="Discord avatar" onerror="avatarFail(this)">
           <img class="deco" id="deco" alt="" aria-hidden="true" src="https://cdn.discordapp.com/media/v1/collectibles-shop/1333866045236314327/animated" onerror="this.onerror=function(){this.remove()};this.src='https://cdn.discordapp.com/media/v1/collectibles-shop/1333866045236314327/static'">
           <span class="status-dot offline" id="statusDot" role="img" aria-label="Offline" title="Offline"></span>
         </div>
@@ -372,7 +374,7 @@ button:focus-visible,a:focus-visible{outline:1px dotted var(--ink);outline-offse
   <section class="win" id="win-chess" data-title="Chess.com — kelalix" data-icon="chess" data-x="520" data-y="350" data-w="520" hidden>
     <div class="content" style="padding:8px">
       <div class="chess-profile">
-        <img id="chessAvatar" src="profile.webp" alt="Chess.com profile avatar">
+        <img id="chessAvatar" src="profile.webp" alt="Chess.com profile avatar" onerror="avatarFail(this)">
         <div class="chess-identity">
           <strong id="chessName">kelalix</strong>
           <span id="chessHandle">@kelalix</span>
@@ -786,14 +788,21 @@ function syncMax(id){
   const b = wins[id].el.querySelector(".tbtn.max"), on = !!wins[id].max;
   if (b) { b.setAttribute("aria-label", on ? "Restore" : "Maximize"); b.title = on ? "Restore" : "Maximize"; }
 }
+/* content grows with the window: it keeps its normal layout and is scaled up to fill the larger area */
+function setMaxScale(id){
+  const o = wins[id], v = o.saved, r = desk.getBoundingClientRect();
+  let z = Math.min(r.width / (v.w0 || r.width), r.height / (v.h0 || r.height));
+  z = z < 1.06 ? 1 : Math.min(z, 3);
+  o.el.style.setProperty("--z", z.toFixed(3));
+}
 function maximizeWin(id){
   const o = wins[id], body = physicsBodies.get(id);
   if (!o || o.max) return;
   const el = o.el, s = el.style, r = desk.getBoundingClientRect();
   o.saved = { left:s.left, top:s.top, width:s.width, height:s.height, maxHeight:s.maxHeight,
     arranged:el.classList.contains("arranged"), x:body.x, y:body.y, bx:body.baseX, by:body.baseY,
-    dw:r.width, dh:r.height, mobile:isMobile() };
-  o.max = true; el.classList.add("max");
+    dw:r.width, dh:r.height, mobile:isMobile(), w0:el.offsetWidth, h0:el.offsetHeight };
+  o.max = true; el.classList.add("max"); setMaxScale(id);
   body.dragging = false; body.vx = body.vy = 0; body.x = body.baseX = 0; body.y = body.baseY = 0;
   renderPhysicsBody(el, body); syncMax(id); focusWin(id);
 }
@@ -908,6 +917,7 @@ function arrangeWindows(){
 window.addEventListener("resize", () => {
   if (windowsArranged) arrangeWindows();
   else placeOpenWindowsInHomeSlots();
+  Object.entries(wins).forEach(([id,o]) => { if (o.max) setMaxScale(id); });
 });
 
 /* ─── desktop icons ─── */
@@ -1060,7 +1070,7 @@ async function loadChessProfile(){
     if (profile.avatar) {
       chessEl("chessAvatar").src = profile.avatar;
       chessEl("chessAvatar").onerror = () => {
-        chessEl("chessAvatar").onerror = null;
+        chessEl("chessAvatar").onerror = () => avatarFail(chessEl("chessAvatar"));
         chessEl("chessAvatar").src = "profile.webp";
       };
     }
